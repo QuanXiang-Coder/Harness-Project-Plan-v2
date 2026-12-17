@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目计划与推进 · SQLite"
+  short_description: "按用户目标整理大小计划、需求与依赖，提交成果并逐项校验"
+  default_prompt: "用 $harness-project-plan 接手项目。再次阅读我的所有输入和想法，再开始动手。"
